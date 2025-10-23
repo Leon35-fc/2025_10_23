@@ -4,5 +4,8 @@ const texts = ['Creare i post-it','Cololarli', 'Affiancarli', 'Spaziarrli', 'Omb
 const bacheca = document.querySelector('main')
 
 const createPostIt(){
-    
+    for(let i=0, i < tasks.length; i++)
+        const postIt = document.createElement('div')
+        postIt.classList.add('post-it')
+        
 }
