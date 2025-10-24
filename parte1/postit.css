@@ -60,7 +60,9 @@ body{
 
 section{
   margin: 8em auto;
-  width: 70vw;
+  margin-top: 30vh;
+  width: 90vw;
+  max-width: 1200px;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -69,40 +71,54 @@ section{
 
 div {
     width: 200px;
-    height: 150px;
-    margin: 4em;
+    height: 170px;
+    margin: 1.5em;
     text-align: center;
-    box-shadow: 4px 4px 8px 1px rgb(169, 169, 169);
+    box-shadow: 2px 2px 6px 2px rgb(169, 169, 169, 1);
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
+@keyframes stick-to-board {
+  0%{
+    opacity: 0;
+    transform: scale(250%);
+  }
+  30%{
+    opacity: 0.7;
+  }
+  100%{
+    opacity: 1;
+    transform: scale(100%);
+  }
+
+}
+
+.stick{
+  animation: stick-to-board 4s cubic-bezier(0.25, 0.46, 0.45, 1.5) 0s 1 forwards;
+}
 
 .post-it{
-  transform: scale(140%);
-    /* transform: rotate(-5deg) scale(100%);
-    transition: scale(100%) 1s linear 0.5s; */
+  transform: scale(400%);
 }
 
 h3{
-    font-size: 2em;
+  font-size: 2em;
+  }
+
+p{
+  font-size: 1em;
 }
 
+/* h3, p{
+  transform: scale(200%);
+} */
 
 /* main.post-it{
     transform: scale(100%);
 } */
 
-/* div.post-it{
-  transform: scale(100%);
-  transition: scale 1s linear 0.5s;
-} */
-
-div.post-it:hover{
-transform: scale(160%);
-  /* box-shadow: 4px 4px 8px 4px rgb(169, 169, 169); */
-}
 .burly{
   transform: rotate(-5deg);
   background:linear-gradient(to bottom, burlywood, rgb(198, 162, 116));
@@ -121,4 +137,34 @@ transform: scale(160%);
 .verde{
   transform: rotate(5deg);
   background: linear-gradient(to bottom,#b2fba5,#77a96e);
+}
+
+.giallo{
+  transform: rotate(-4deg);
+  background: linear-gradient(to bottom,#edd27c,#a19055);
+}
+
+.lilla{
+  transform: rotate(3deg);
+  background: linear-gradient(to bottom,#e9a3c4,#a17188);
+}
+
+.crema{
+  transform: rotate(-2deg);
+  background: linear-gradient(to bottom,#e6c3a9,#a28a77);
+}
+
+.lilla{
+  transform: rotate(1deg);
+  background: linear-gradient(to bottom,#ccbeb5,#7d756f);
+}
+
+div.post-it{
+  /* transform: scale(100%); */
+  transition: transform 0.5s ease-out 0.1s, box-shadow 0.5s ease-out 0.1s;
+}
+
+div.post-it:hover{
+  transform: scale(120%);
+  box-shadow: 6px 18px 8px 4px rgb(169, 169, 169, 0.4);
 }
