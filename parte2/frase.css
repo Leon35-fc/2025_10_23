@@ -8,3 +8,40 @@
 7 ritardare progressivamente l'animazione delle altre 2 parole 
 */
 
+main{
+    padding: 30vh;
+    display: flex;
+    flex-direction: row;
+}
+
+#testoAlternato {
+    width: 80%;
+    margin: 6em, auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+}
+
+p{
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 1em 0em 1em 0.5em;
+    border: 2px solid black;
+    display: flex;
+    justify-content: start;
+}
+
+i{
+    color: fuchsia;
+}
+
+span{
+    display: flex;
+    flex-direction:column ;    
+}
+
+.parole{
+    position: relative;
+    left: -80px;
+}
